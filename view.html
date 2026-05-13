@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBin - 查看代码片段</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><a href="/">CodeBin</a></h1>
+        </header>
+
+        <div id="passwordForm" class="password-form hidden">
+            <h3>此代码片段已加密</h3>
+            <p>请输入密码以查看内容</p>
+            <input type="password" id="passwordInput" placeholder="输入密码...">
+            <button id="verifyBtn" class="submit-btn">验证密码</button>
+            <p id="errorMsg" class="error hidden">密码错误，请重试</p>
+        </div>
+
+        <div id="pasteContent" class="paste-content hidden">
+            <div class="paste-header">
+                <h2 id="pasteTitle"></h2>
+                <div class="paste-meta">
+                    <span id="pasteLanguage" class="lang-badge"></span>
+                    <span id="pasteCreated"></span>
+                    <span id="visitCount" class="visit-badge"></span>
+                </div>
+            </div>
+
+            <pre id="codePre"><code id="codeDisplay" class="code-block"></code></pre>
+
+            <div class="stats-section">
+                <h3>访问记录</h3>
+                <ul id="visitList" class="visit-list"></ul>
+            </div>
+
+            <div class="similar-section">
+                <h3>相似代码片段</h3>
+                <div id="similarList" class="similar-list"></div>
+            </div>
+        </div>
+
+        <div id="errorPage" class="error-page hidden">
+            <h2 id="errorTitle"></h2>
+            <p id="errorDesc"></p>
+            <a href="/" class="submit-btn">返回首页</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
